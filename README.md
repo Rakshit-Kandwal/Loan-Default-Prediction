@@ -55,3 +55,7 @@ Conclusion
 Logistic Regression performed better than Random Forest because the dataset is very small (614 rows). On small datasets, a simple model generalizes better, while Random Forest overfits.
 
 Credit_History was found to be the most important feature for loan approval. This model can help banks to take faster and safer loan decisions
+
+DataSet
+
+https://www.kaggle.com/datasets/altruistdelhite04/loan-prediction-problem-dataset
